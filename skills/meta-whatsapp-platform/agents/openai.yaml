@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta WhatsApp Platform CTO"
+  short_description: "Meta WhatsApp Cloud API + WABAR playbook"
+  default_prompt: "Use $meta-whatsapp-platform to plan a compliant WABAR WhatsApp Business Platform change."
